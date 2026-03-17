@@ -8,7 +8,7 @@ O Gemini CLI atualmente suporta as gerações mais recentes: **Gemini 3.0** e **
 
 ## 🏆 A Regra de Ouro: Use Sempre o Modelo "Pro"
 
-Para 99% das tarefas de cibersegurança neste projeto, **recomendamos expressamente o uso de modelos da classe "Pro"** (ex: `gemini-3.0-pro` ou `gemini-2.5-pro`).
+Para 99% das tarefas de cibersegurança neste projeto, **recomendamos expressamente o uso de modelos da classe "Pro"** (ex: `gemini-3.1-pro` ou `gemini-2.5-pro`).
 
 ### Por que não usar o modelo "Flash" ou "Mini"?
 
@@ -29,7 +29,7 @@ Você define qual modelo deseja usar na hora de iniciar o programa no seu termin
 Se você iniciar apenas com `gemini`, ele pode assumir um modelo padrão (frequentemente o Flash). Para forçar o uso do modelo Pro de última geração (Recomendado), inicie a CLI com a flag `--model`:
 
 ```bash
-gemini --model gemini-3.0-pro
+gemini --model gemini-3.1-pro-preview
 ```
 
 *(Dica: Você pode criar um `alias` no seu bashrc/zshrc para não ter que digitar isso toda vez).*
